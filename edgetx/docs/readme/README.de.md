@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>Deutsch</strong> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>Deutsch</strong> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ Ein EdgeTX-**Modell** speichert die Einstellungen deiner Fernsteuerung. Lege ein
 
 **Warum die Schalterbelegung wichtig ist.** Über USB erkennt Windows nummerierte Tasten. Das Senderprofil des Spiels erwartet bestimmte Nummern, um eine Runde zu starten oder zurückzugehen. Dein Modell legt fest, welche Nummer die Fernsteuerung beim Umlegen eines Schalters sendet. Stimmt die Nummer nicht, kann der Schalter eine andere Aktion auslösen oder ohne Wirkung bleiben. [So überträgt EdgeTX die USB-Steuerbefehle](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Eine FPV-Fernsteuerung, eine Videobrille und eine kleine Drohne auf einer Werkbank mit Blick auf das neonbeleuchtete LiPo City](media/edgetx-arcade-workbench.jpg)
+![Eine FPV-Fernsteuerung, eine Videobrille und eine kleine Drohne auf einer Werkbank mit Blick auf das neonbeleuchtete LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Fernsteuerung einrichten](#set-up-your-radio) · [Unter Windows per USB spielen](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ Hast du schon ein Modell für einen Simulator? Du kannst es zum Spielen verwende
 <a name="play-over-usb-on-windows"></a>
 ## Unter Windows per USB spielen
 
-![Illustration einer per USB mit einem Laptop verbundenen FPV-Fernsteuerung auf einer neonbeleuchteten Werkbank](media/edgetx-usb-desk.jpg)
+![Illustration einer per USB mit einem Laptop verbundenen FPV-Fernsteuerung auf einer neonbeleuchteten Werkbank](../../media/edgetx-usb-desk.jpg)
 
 1. Wähle bei abgezogenem USB-Kabel das Spielmodell und prüfe, ob unter **Model Setup → USB Joystick** die Einstellung **Classic** ausgewählt ist. Stecke ein USB-Datenkabel in den **Datenanschluss** der Fernsteuerung und wähle **USB Joystick**, falls du danach gefragt wirst.
 2. Drücke **Windows + R**, gib `joy.cpl` ein und drücke die **Eingabetaste**. Wähle deine Fernsteuerung und öffne **Eigenschaften → Testen**. Bewege beide Knüppel und lege die Schalter um. Mit der TX-15-Vorlage leuchten beim Umlegen die Tastenanzeigen **1–12** auf.
@@ -53,4 +53,4 @@ Wenn du einen Schalter über USB nutzen möchtest, richte ihn so ein, dass er ei
 
 </details>
 
-[Spiele ansehen](../README.de.md) · [Vorlagendatei](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Lizenz der Vorlage](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Details zur Vorlage](template-reference.md)
+[Spiele ansehen](../../../docs/readme/README.de.md) · [Vorlagendatei](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Lizenz der Vorlage](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Details zur Vorlage](../template-reference.md)

@@ -1,6 +1,6 @@
 <p align="center">
-  <strong>English</strong> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
-  <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
+  <strong>English</strong> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.pt-BR.md">Português (Brasil)</a> · <a href="docs/readme/README.it.md">Italiano</a> · <a href="docs/readme/README.nl.md">Nederlands</a><br>
+  <a href="docs/readme/README.pl.md">Polski</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.uk.md">Українська</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.zh-TW.md">繁體中文</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a>
 </p>
 
 # Set up your EdgeTX radio for games
@@ -51,4 +51,4 @@ If you want to use a switch over USB, set it up to send a button the game reads.
 
 </details>
 
-[Browse the games](../README.md) · [Template file](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Template license](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Template reference](template-reference.md)
+[Browse the games](../README.md) · [Template file](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Template license](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Template reference](docs/template-reference.md)

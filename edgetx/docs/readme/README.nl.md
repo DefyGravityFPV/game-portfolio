@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <strong>Nederlands</strong><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <strong>Nederlands</strong><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ Een EdgeTX-**model** is een set opgeslagen zenderinstellingen. Maak een apart mo
 
 **Waarom je de schakelaars instelt.** Via USB ziet Windows genummerde knoppen. Het zenderprofiel van een game verwacht specifieke nummers om bijvoorbeeld een spel te starten of terug te gaan. Het model bepaalt welk knopnummer de zender doorgeeft wanneer je een schakelaar omzet. Komen de nummers niet overeen, dan kan de schakelaar een andere actie uitvoeren of niets doen. [Zo geeft EdgeTX USB-besturing door](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Een FPV-zender, een bril en een kleine quad op een werkbank met uitzicht op het neonverlichte LiPo City](media/edgetx-arcade-workbench.jpg)
+![Een FPV-zender, een bril en een kleine quad op een werkbank met uitzicht op het neonverlichte LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Stel je zender in](#set-up-your-radio) · [Speel op Windows via USB](#play-over-usb-on-windows)
 
@@ -31,7 +31,7 @@ Open op de zender **Manage Models → New → New Model**. Open de map **EdgeTX 
 
 ## Speel op Windows via USB
 
-![Illustratie van een FPV-zender die via USB is aangesloten op een laptop op een neonverlichte werkbank](media/edgetx-usb-desk.jpg)
+![Illustratie van een FPV-zender die via USB is aangesloten op een laptop op een neonverlichte werkbank](../../media/edgetx-usb-desk.jpg)
 
 1. Selecteer het model voor games terwijl de USB-kabel los is. Controleer of **Model Setup → USB Joystick** op **Classic** staat. Sluit een USB-datakabel aan op de **datapoort** van je zender en kies **USB Joystick** als de zender daarom vraagt.
 2. Druk op **Windows + R**, typ `joy.cpl` en druk op **Enter**. Selecteer je zender en open **Eigenschappen → Testen**. Beweeg beide knuppels en zet de schakelaars om. Met het TX-15-sjabloon reageren de knopindicatoren **1–12** op de schakelaars.
@@ -55,4 +55,4 @@ Wil je een schakelaar via USB gebruiken, stel die dan in om een knopnummer door 
 
 </details>
 
-[Bekijk de games](../README.nl.md) · [Sjabloonbestand](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licentie van het sjabloon](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Technische gegevens van het sjabloon](template-reference.md)
+[Bekijk de games](../../../docs/readme/README.nl.md) · [Sjabloonbestand](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licentie van het sjabloon](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Technische gegevens van het sjabloon](../template-reference.md)

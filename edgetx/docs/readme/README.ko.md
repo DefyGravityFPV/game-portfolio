@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong>
 </p>
 
@@ -9,7 +9,7 @@ EdgeTX의 **모델**은 조종기 설정을 모아 저장한 것입니다. 게�
 
 **스위치 설정이 중요한 이유.** USB로 연결하면 Windows는 스위치 입력을 번호가 붙은 버튼으로 받습니다. 게임의 조종기 프리셋은 시작이나 뒤로 가기에 정해진 버튼 번호를 사용합니다. 모델 설정에 따라 스위치를 움직였을 때 전송되는 번호가 정해집니다. 번호가 맞지 않으면 다른 동작이 실행되거나 아무 반응이 없을 수 있습니다. [EdgeTX가 USB 입력을 보내는 방식](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![네온이 빛나는 LiPo City가 내려다보이는 작업대 위에 FPV 조종기, 고글, 소형 쿼드콥터가 놓여 있다](media/edgetx-arcade-workbench.jpg)
+![네온이 빛나는 LiPo City가 내려다보이는 작업대 위에 FPV 조종기, 고글, 소형 쿼드콥터가 놓여 있다](../../media/edgetx-arcade-workbench.jpg)
 
 [조종기 설정하기](#set-up-your-radio) · [Windows에서 USB로 플레이하기](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ EdgeTX의 **모델**은 조종기 설정을 모아 저장한 것입니다. 게�
 <a name="play-over-usb-on-windows"></a>
 ## Windows에서 USB로 플레이하기
 
-![네온빛 작업대에서 FPV 조종기와 노트북이 USB 케이블로 연결되어 있다](media/edgetx-usb-desk.jpg)
+![네온빛 작업대에서 FPV 조종기와 노트북이 USB 케이블로 연결되어 있다](../../media/edgetx-usb-desk.jpg)
 
 1. USB 케이블을 뺀 상태에서 게임용 모델을 선택하고 **모델 설정(Model Setup) → USB Joystick**이 **Classic**으로 설정되어 있는지 확인하세요. USB 데이터 케이블을 조종기의 **데이터 포트**에 꽂고, 연결 방식을 묻는 메시지가 나오면 **USB Joystick**을 선택하세요.
 2. **Windows + R**을 누르고 `joy.cpl`을 입력한 뒤 **Enter**를 누르세요. 조종기를 선택하고 **속성(Properties) → 테스트(Test)**를 여세요. 두 스틱을 움직이고 스위치를 조작해 보세요. TX-15 템플릿에서는 스위치가 화면의 버튼 표시등 **1–12번**에 대응합니다.
@@ -53,4 +53,4 @@ USB로 스위치를 사용하려면 게임이 읽을 수 있는 버튼 신호를
 
 </details>
 
-[게임 둘러보기](../README.ko.md) · [템플릿 파일](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [템플릿 라이선스](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [템플릿 참고 자료](template-reference.md)
+[게임 둘러보기](../../../docs/readme/README.ko.md) · [템플릿 파일](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [템플릿 라이선스](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [템플릿 참고 자료](../template-reference.md)

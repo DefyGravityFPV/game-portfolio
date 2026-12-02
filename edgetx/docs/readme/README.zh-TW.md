@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@
 
 **為什麼開關也要設定？** 透過 USB 連線時，Windows 辨識的是有編號的按鈕。遊戲的遙控器預設會用特定的按鈕編號執行開始或返回等操作。撥動開關時，模型會告訴遙控器該送出哪個編號。如果編號不符，開關可能觸發別的動作，也可能沒有反應。 [瞭解 EdgeTX 如何透過 USB 傳送控制訊號](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![FPV 遙控器、飛行眼鏡和小型四軸機放在工作桌上，遠處是霓虹閃爍的 LiPo City](media/edgetx-arcade-workbench.jpg)
+![FPV 遙控器、飛行眼鏡和小型四軸機放在工作桌上，遠處是霓虹閃爍的 LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [設定遙控器](#set-up-your-radio) · [在 Windows 上透過 USB 遊玩](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@
 <a name="play-over-usb-on-windows"></a>
 ## 在 Windows 上透過 USB 遊玩
 
-![霓虹燈下的工作桌上，一台 FPV 遙控器透過 USB 連接筆記型電腦](media/edgetx-usb-desk.jpg)
+![霓虹燈下的工作桌上，一台 FPV 遙控器透過 USB 連接筆記型電腦](../../media/edgetx-usb-desk.jpg)
 
 1. 先拔掉 USB 線，選取遊戲模型，確認 **模型設定（Model Setup）→ USB Joystick** 已設為 **Classic**。再把 USB 資料線插入遙控器的 **資料連接埠**。如果出現提示，請選擇 **USB Joystick**。
 2. 按 **Windows + R**，輸入 `joy.cpl`，再按 **Enter**。選取遙控器，開啟 **內容（Properties）→ 測試（Test）**。移動兩支搖桿，再撥動開關。使用 TX-15 範本時，開關對應編號 **1–12** 的按鈕指示燈。
@@ -53,4 +53,4 @@
 
 </details>
 
-[瀏覽遊戲](../README.zh-TW.md) · [範本檔案](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [範本授權](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [範本參考](template-reference.md)
+[瀏覽遊戲](../../../docs/readme/README.zh-TW.md) · [範本檔案](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [範本授權](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [範本參考](../template-reference.md)

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <strong>Polski</strong> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@
 
 **Po co ustawiać przełączniki?** Przez USB system Windows widzi ponumerowane przyciski. Profil aparatury w grze czeka na określone numery, aby rozpocząć rozgrywkę lub wrócić do poprzedniego ekranu. Model określa, jaki numer aparatura wysyła po zmianie położenia przełącznika. Jeśli numery się nie zgadzają, przełącznik może uruchomić inną funkcję lub nie zadziałać wcale. [Jak EdgeTX przesyła sygnały sterowania przez USB](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Aparatura FPV, gogle i mały dron na stole warsztatowym z widokiem na oświetlone neonami LiPo City](media/edgetx-arcade-workbench.jpg)
+![Aparatura FPV, gogle i mały dron na stole warsztatowym z widokiem na oświetlone neonami LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Skonfiguruj aparaturę](#set-up-your-radio) · [Graj na Windows przez USB](#play-over-usb-on-windows)
 
@@ -31,7 +31,7 @@ W aparaturze otwórz **Manage Models → New → New Model**. Otwórz folder **E
 
 ## Graj na Windows przez USB
 
-![Ilustracja aparatury FPV połączonej kablem USB z laptopem na stole warsztatowym oświetlonym neonami](media/edgetx-usb-desk.jpg)
+![Ilustracja aparatury FPV połączonej kablem USB z laptopem na stole warsztatowym oświetlonym neonami](../../media/edgetx-usb-desk.jpg)
 
 1. Przy odłączonym kablu USB wybierz model do gier i sprawdź, czy **Model Setup → USB Joystick** jest ustawione na **Classic**. Podłącz kabel USB do transmisji danych do **portu danych** aparatury. Jeśli pojawi się pytanie o tryb połączenia, wybierz **USB Joystick**.
 2. Naciśnij **Windows + R**, wpisz `joy.cpl` i naciśnij **Enter**. Wybierz aparaturę i otwórz **Właściwości → Test**. Poruszaj oboma drążkami i zmieniaj położenie przełączników. Przy użyciu szablonu dla TX-15 przełączniki zapalają kontrolki przycisków **1–12**.
@@ -55,4 +55,4 @@ Aby używać przełącznika przez USB, ustaw go tak, aby odpowiadał przyciskowi
 
 </details>
 
-[Zobacz gry](../README.pl.md) · [Plik szablonu](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licencja szablonu](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Dane techniczne szablonu](template-reference.md)
+[Zobacz gry](../../../docs/readme/README.pl.md) · [Plik szablonu](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licencja szablonu](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Dane techniczne szablonu](../template-reference.md)

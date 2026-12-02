@@ -2,12 +2,12 @@
 
 [English](template-reference.md)
 
-**Шаблон TX-15 у режимі Mode 2, версія 4** — це спільна ігрова модель для TX-15 зі штатними перемикачами й прошивкою EdgeTX 2.12. Шаблон використовує режим USB-джойстика **Classic**. Внутрішній і зовнішній радіомодулі вимкнено. Перед використанням шаблону встановіть на пульті **Mode 2**. Створіть модель і перевірте керування за посібником. [Посібник із налаштування](README.uk.md)
+**Шаблон TX-15 у режимі Mode 2, версія 4** — це спільна ігрова модель для TX-15 зі штатними перемикачами й прошивкою EdgeTX 2.12. Шаблон використовує режим USB-джойстика **Classic**. Внутрішній і зовнішній радіомодулі вимкнено. Перед використанням шаблону встановіть на пульті **Mode 2**. Створіть модель і перевірте керування за посібником. [Посібник із налаштування](readme/README.uk.md)
 
 ## Завантаження та поширення
 
 - [Завантажити ZIP-архів із шаблоном](https://raw.githubusercontent.com/DefyGravityFPV/game-portfolio/main/edgetx/EdgeTX-Games-Template.zip) · [Завантажити файл YAML](https://raw.githubusercontent.com/DefyGravityFPV/game-portfolio/main/edgetx/TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml)
-- [Ліцензія EdgeTX Games Template Free Distribution License 1.0](TEMPLATES/EdgeTX%20Games/LICENSE.txt)
+- [Ліцензія EdgeTX Games Template Free Distribution License 1.0](../TEMPLATES/EdgeTX%20Games/LICENSE.txt)
 
 В окремому ZIP-архіві файл YAML, обидва описи для меню та ліцензія лежать у папці `TEMPLATES/EdgeTX Games/`, зображення моделі має шлях `IMAGES/GamePad.png`. Архів також містить інструкції зі встановлення. Копії шаблону в ZIP-архівах ігор мають містити той самий файл YAML, ліцензію та зображення за цими шляхами. Звірте контрольні суми SHA-256 за таблицею нижче.
 
@@ -23,7 +23,7 @@
 
 ## Описи в меню пульта
 
-Збережіть [about.txt](TEMPLATES/EdgeTX%20Games/about.txt) і [EdgeTX Games.txt](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.txt) у тій самій папці, що й файл YAML. У меню **New Model** пульт показує текст з `about.txt`, коли виділено папку, та з `EdgeTX Games.txt`, коли виділено шаблон. [Штатні шаблони EdgeTX](https://github.com/EdgeTX/edgetx-sdcard/tree/master/sdcard/color/TEMPLATES/1.Wizard)
+Збережіть [about.txt](../TEMPLATES/EdgeTX%20Games/about.txt) і [EdgeTX Games.txt](../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.txt) у тій самій папці, що й файл YAML. У меню **New Model** пульт показує текст з `about.txt`, коли виділено папку, та з `EdgeTX Games.txt`, коли виділено шаблон. [Штатні шаблони EdgeTX](https://github.com/EdgeTX/edgetx-sdcard/tree/master/sdcard/color/TEMPLATES/1.Wizard)
 
 ## Відповідність каналів і кнопок
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ EdgeTX の **モデル** とは、プロポの設定をひとまとめに保存�
 
 **スイッチの割り当てが必要な理由。** USB で接続すると、Windows はスイッチの操作を番号付きのボタンとして受け取ります。ゲームのプロポ用プリセットでは、開始や戻る操作に特定のボタン番号が割り当てられています。モデルの設定で、どのスイッチを動かすとどの番号が送られるかが決まります。番号が合わないと、別の操作になったり、何も反応しなかったりします。 [EdgeTX の USB 操作信号の仕組み](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![ネオンに照らされた LiPo City を望む作業台に、FPV プロポ、ゴーグル、小型クアッドが並ぶ](media/edgetx-arcade-workbench.jpg)
+![ネオンに照らされた LiPo City を望む作業台に、FPV プロポ、ゴーグル、小型クアッドが並ぶ](../../media/edgetx-arcade-workbench.jpg)
 
 [プロポを設定する](#set-up-your-radio) · [Windows で USB 接続して遊ぶ](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ EdgeTX の **モデル** とは、プロポの設定をひとまとめに保存�
 <a name="play-over-usb-on-windows"></a>
 ## Windows で USB 接続して遊ぶ
 
-![ネオンの光が差す作業台で、FPV プロポとノートパソコンが USB でつながっている](media/edgetx-usb-desk.jpg)
+![ネオンの光が差す作業台で、FPV プロポとノートパソコンが USB でつながっている](../../media/edgetx-usb-desk.jpg)
 
 1. USB ケーブルを抜いた状態でゲーム用モデルを選択し、**モデル設定（Model Setup）→ USB Joystick** が **Classic** になっていることを確認します。USB データケーブルをプロポの **データ用ポート** に接続します。接続モードを聞かれたら **USB Joystick** を選びます。
 2. **Windows + R** を押し、`joy.cpl` と入力して **Enter** を押します。プロポを選び、**プロパティ（Properties）→ テスト（Test）** を開きます。両方のスティックを動かし、スイッチも操作してみます。TX-15 テンプレートでは、スイッチは画面上のボタン **1–12** に対応します。
@@ -53,4 +53,4 @@ USB でスイッチを使う場合は、ゲームが読み取れるボタンを�
 
 </details>
 
-[ゲーム一覧を見る](../README.ja.md) · [テンプレートファイル](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [テンプレートのライセンス](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [テンプレートのリファレンス](template-reference.md)
+[ゲーム一覧を見る](../../../docs/readme/README.ja.md) · [テンプレートファイル](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [テンプレートのライセンス](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [テンプレートのリファレンス](../template-reference.md)

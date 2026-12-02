@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <strong>简体中文</strong> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@
 
 **为什么要设置开关映射？** 通过 USB 连接时，Windows 识别的是带编号的按钮。游戏的遥控器预设会用特定的按钮编号来开始一局或返回。拨动开关时，模型会告诉遥控器该发送哪个编号。如果编号对不上，开关可能触发别的操作，也可能没有反应。 [了解 EdgeTX 如何通过 USB 传送控制信号](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![一台 FPV 遥控器、一副飞行眼镜和一架小型四轴飞行器放在工作台上，远处是霓虹闪烁的 LiPo City](media/edgetx-arcade-workbench.jpg)
+![一台 FPV 遥控器、一副飞行眼镜和一架小型四轴飞行器放在工作台上，远处是霓虹闪烁的 LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [设置遥控器](#set-up-your-radio) · [在 Windows 上通过 USB 游玩](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@
 <a name="play-over-usb-on-windows"></a>
 ## 在 Windows 上通过 USB 游玩
 
-![霓虹灯下的工作台上，一台 FPV 遥控器通过 USB 连接到笔记本电脑](media/edgetx-usb-desk.jpg)
+![霓虹灯下的工作台上，一台 FPV 遥控器通过 USB 连接到笔记本电脑](../../media/edgetx-usb-desk.jpg)
 
 1. 先拔掉 USB 线，选中游戏模型，确认 **模型设置（Model Setup）→ USB Joystick** 已设为 **Classic**。再把 USB 数据线插入遥控器的 **数据接口**。如果出现提示，选择 **USB Joystick**。
 2. 按 **Windows + R**，输入 `joy.cpl`，再按 **Enter**。选中遥控器，打开 **属性（Properties）→ 测试（Test）**。移动两个摇杆，再拨动开关。使用 TX-15 模板时，开关对应编号 **1–12** 的按钮指示灯。
@@ -53,4 +53,4 @@
 
 </details>
 
-[浏览游戏](../README.zh-CN.md) · [模板文件](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [模板许可](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [模板参考](template-reference.md)
+[浏览游戏](../../../docs/readme/README.zh-CN.md) · [模板文件](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [模板许可](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [模板参考](../template-reference.md)

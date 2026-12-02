@@ -36,4 +36,4 @@ EdgeTX Games для RadioMaster TX15
 зображення відсутнє, перевірте, чи є на SD-карті файл IMAGES/GamePad.png.
 
 Посібник для гравців
-https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.uk.md
+https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/docs/readme/README.uk.md

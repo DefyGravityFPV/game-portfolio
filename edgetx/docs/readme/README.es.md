@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <strong>Español</strong> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <strong>Español</strong> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ Un **modelo** de EdgeTX es un conjunto de ajustes guardados de la emisora. Crea 
 
 **Por qué importa configurar los interruptores.** Al conectar la emisora por USB, Windows detecta botones numerados. La configuración que trae el juego para la emisora busca números concretos para empezar una partida o volver atrás. El modelo le indica a la emisora qué número debe enviar cuando accionas un interruptor. Si los números no coinciden, el interruptor puede activar otra acción o no hacer nada. [Cómo envía EdgeTX los controles por USB](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Una emisora FPV, unas gafas y un dron pequeño sobre una mesa de trabajo con vistas a las luces de neón de LiPo City](media/edgetx-arcade-workbench.jpg)
+![Una emisora FPV, unas gafas y un dron pequeño sobre una mesa de trabajo con vistas a las luces de neón de LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Configura tu emisora](#set-up-your-radio) · [Juega por USB en Windows](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ En la emisora, abre **Manage Models → New → New Model**. Abre la carpeta **E
 <a name="play-over-usb-on-windows"></a>
 ## Juega por USB en Windows
 
-![Ilustración de una emisora FPV conectada por USB a un portátil sobre una mesa de trabajo iluminada con neón](media/edgetx-usb-desk.jpg)
+![Ilustración de una emisora FPV conectada por USB a un portátil sobre una mesa de trabajo iluminada con neón](../../media/edgetx-usb-desk.jpg)
 
 1. Con el USB desconectado, selecciona el modelo de juegos y comprueba que **Model Setup → USB Joystick** esté en **Classic**. Conecta un cable USB de datos al **puerto de datos** de la emisora y elige **USB Joystick** si aparece la opción.
 2. Pulsa **Windows + R**, escribe `joy.cpl` y pulsa **Intro**. Selecciona tu emisora y abre **Propiedades → Prueba**. Mueve las dos palancas y acciona los interruptores. Con la plantilla de la TX-15, los interruptores encienden los indicadores de los botones **1–12**.
@@ -53,4 +53,4 @@ Si quieres usar un interruptor por USB, configúralo para que envíe un botón q
 
 </details>
 
-[Ver los juegos](../README.es.md) · [Archivo de la plantilla](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licencia de la plantilla](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Referencia de la plantilla](template-reference.md)
+[Ver los juegos](../../../docs/readme/README.es.md) · [Archivo de la plantilla](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licencia de la plantilla](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Referencia de la plantilla](../template-reference.md)

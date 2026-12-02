@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <strong>Français</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <strong>Français</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ Un **modèle** EdgeTX regroupe les réglages enregistrés de votre radiocommande
 
 **Pourquoi configurer les interrupteurs.** En USB, Windows détecte des boutons numérotés. Le profil de radiocommande du jeu attend des numéros précis pour démarrer une partie ou revenir en arrière. Le modèle indique à la radio quel numéro transmettre quand vous actionnez un interrupteur. Si le numéro ne correspond pas, l’interrupteur peut déclencher une autre action ou rester sans effet. [Comment EdgeTX transmet les commandes par USB](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Une radiocommande FPV, des lunettes et un petit drone sur un établi avec vue sur les néons de LiPo City](media/edgetx-arcade-workbench.jpg)
+![Une radiocommande FPV, des lunettes et un petit drone sur un établi avec vue sur les néons de LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Configurez votre radiocommande](#set-up-your-radio) · [Jouez en USB sous Windows](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ Sur la radiocommande, ouvrez **Manage Models → New → New Model**. Ouvrez le 
 <a name="play-over-usb-on-windows"></a>
 ## Jouez en USB sous Windows
 
-![Illustration d’une radiocommande FPV reliée par USB à un ordinateur portable sur un établi éclairé au néon](media/edgetx-usb-desk.jpg)
+![Illustration d’une radiocommande FPV reliée par USB à un ordinateur portable sur un établi éclairé au néon](../../media/edgetx-usb-desk.jpg)
 
 1. Avec le câble USB débranché, sélectionnez le modèle de jeu et vérifiez que **Model Setup → USB Joystick** est réglé sur **Classic**. Branchez un câble USB de données sur le **port de données** de la radiocommande et choisissez **USB Joystick** si l’option s’affiche.
 2. Appuyez sur **Windows + R**, saisissez `joy.cpl` et appuyez sur **Entrée**. Sélectionnez votre radiocommande, puis ouvrez **Propriétés → Tester**. Bougez les deux manches et actionnez les interrupteurs. Avec le modèle prédéfini pour la TX-15, les interrupteurs allument les voyants des boutons **1–12**.
@@ -53,4 +53,4 @@ Pour utiliser un interrupteur en USB, configurez-le pour qu’il envoie un bouto
 
 </details>
 
-[Voir les jeux](../README.fr.md) · [Fichier du modèle prédéfini](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licence du modèle](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Référence du modèle](template-reference.md)
+[Voir les jeux](../../../docs/readme/README.fr.md) · [Fichier du modèle prédéfini](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licence du modèle](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Référence du modèle](../template-reference.md)

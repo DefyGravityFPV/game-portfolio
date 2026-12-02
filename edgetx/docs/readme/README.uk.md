@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <strong>Українська</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@
 
 **Навіщо налаштовувати перемикачі.** Через USB Windows розпізнає кнопки за номерами. Ігровий профіль пульта прив’язує ці номери до дій, як-от початок гри чи повернення до попереднього меню. Модель EdgeTX визначає, який номер пульт надішле, коли ви переведете перемикач. Якщо номери не збігаються, перемикач може виконати іншу дію або взагалі не спрацювати. [Як EdgeTX передає команди через USB](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Пульт FPV, окуляри й невеликий дрон на столі з видом на неонове LiPo City](media/edgetx-arcade-workbench.jpg)
+![Пульт FPV, окуляри й невеликий дрон на столі з видом на неонове LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Налаштувати пульт](#set-up-your-radio) · [Грати у Windows через USB](#play-over-usb-on-windows)
 
@@ -31,7 +31,7 @@
 
 ## Грайте у Windows через USB
 
-![Ілюстрація пульта FPV і ноутбука, з’єднаних USB-кабелем на неоновому робочому столі](media/edgetx-usb-desk.jpg)
+![Ілюстрація пульта FPV і ноутбука, з’єднаних USB-кабелем на неоновому робочому столі](../../media/edgetx-usb-desk.jpg)
 
 1. Від’єднайте USB-кабель, виберіть ігрову модель і перевірте, чи в меню **Model Setup → USB Joystick** вибрано **Classic**. Під’єднайте пульт до комп’ютера через **USB-порт для передавання даних** на пульті. Використовуйте кабель із підтримкою передавання даних. Якщо з’явиться запит, виберіть **USB Joystick**.
 2. Натисніть **Windows + R**, введіть `joy.cpl` і натисніть **Enter**. Виберіть свій пульт та відкрийте **Properties → Test**. Порухайте обома ручками й переведіть перемикачі. З шаблоном для TX-15 перемикачі засвічують індикатори кнопок **1–12**.
@@ -55,4 +55,4 @@
 
 </details>
 
-[Переглянути ігри](../README.uk.md) · [Файл шаблону](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Ліцензія шаблону](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Технічна довідка про шаблон](template-reference.uk.md)
+[Переглянути ігри](../../../docs/readme/README.uk.md) · [Файл шаблону](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Ліцензія шаблону](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Технічна довідка про шаблон](../template-reference.uk.md)

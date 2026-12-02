@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <strong>Português (Brasil)</strong> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <strong>Português (Brasil)</strong> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
   <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
@@ -9,7 +9,7 @@ Um **modelo** do EdgeTX é um conjunto de configurações salvas do rádio. Crie
 
 **Por que vale a pena configurar as chaves.** Pela conexão USB, o Windows detecta botões numerados. O perfil de rádio do jogo procura números específicos para iniciar uma partida ou voltar. O modelo diz ao rádio qual número enviar quando você aciona uma chave. Se os números não coincidirem, a chave pode acionar outra função ou não fazer nada. [Como o EdgeTX envia os controles por USB](https://manual.edgetx.org/color-radios/model-settings/model-setup/usb-joystick)
 
-![Um rádio FPV, óculos e um pequeno drone sobre uma bancada com vista para as luzes de neon de LiPo City](media/edgetx-arcade-workbench.jpg)
+![Um rádio FPV, óculos e um pequeno drone sobre uma bancada com vista para as luzes de neon de LiPo City](../../media/edgetx-arcade-workbench.jpg)
 
 [Configure seu rádio](#set-up-your-radio) · [Jogue por USB no Windows](#play-over-usb-on-windows)
 
@@ -29,7 +29,7 @@ No rádio, abra **Manage Models → New → New Model**. Abra a pasta **EdgeTX G
 <a name="play-over-usb-on-windows"></a>
 ## Jogue por USB no Windows
 
-![Ilustração de um rádio FPV e um notebook conectados por USB em uma bancada iluminada por neon](media/edgetx-usb-desk.jpg)
+![Ilustração de um rádio FPV e um notebook conectados por USB em uma bancada iluminada por neon](../../media/edgetx-usb-desk.jpg)
 
 1. Com o cabo USB desconectado, selecione o modelo para jogos e confira se **Model Setup → USB Joystick** está em **Classic**. Conecte um cabo USB de dados à **porta de dados** do rádio e escolha **USB Joystick** se a opção aparecer.
 2. Pressione **Windows + R**, digite `joy.cpl` e pressione **Enter**. Selecione seu rádio e abra **Propriedades → Testar**. Mova os dois manches e acione as chaves. Com a predefinição da TX-15, as chaves acendem os indicadores dos botões **1–12**.
@@ -53,4 +53,4 @@ Para usar uma chave por USB, configure-a para enviar um botão que o jogo reconh
 
 </details>
 
-[Ver os jogos](../README.pt-BR.md) · [Arquivo da predefinição](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licença da predefinição](TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Referência da predefinição](template-reference.md)
+[Ver os jogos](../../../docs/readme/README.pt-BR.md) · [Arquivo da predefinição](../../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml) · [Licença da predefinição](../../TEMPLATES/EdgeTX%20Games/LICENSE.txt) · [Referência da predefinição](../template-reference.md)

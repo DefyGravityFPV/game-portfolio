@@ -2,12 +2,12 @@
 
 [Українська](template-reference.uk.md)
 
-**TX-15 Mode 2 template v4** is the shared EdgeTX Games model for a stock TX-15 running EdgeTX 2.12. It uses Classic USB Joystick, with Internal RF and External RF set to Off. Set the radio itself to Mode 2 before using the template. Follow the player setup guide to create a model and check your controls. [Player setup guide](README.md)
+**TX-15 Mode 2 template v4** is the shared EdgeTX Games model for a stock TX-15 running EdgeTX 2.12. It uses Classic USB Joystick, with Internal RF and External RF set to Off. Set the radio itself to Mode 2 before using the template. Follow the player setup guide to create a model and check your controls. [Player setup guide](../README.md)
 
 ## Download and distribution
 
 - [Download the template ZIP](https://raw.githubusercontent.com/DefyGravityFPV/game-portfolio/main/edgetx/EdgeTX-Games-Template.zip) · [Download the YAML file](https://raw.githubusercontent.com/DefyGravityFPV/game-portfolio/main/edgetx/TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.yml)
-- [EdgeTX Games Template Free Distribution License 1.0](TEMPLATES/EdgeTX%20Games/LICENSE.txt)
+- [EdgeTX Games Template Free Distribution License 1.0](../TEMPLATES/EdgeTX%20Games/LICENSE.txt)
 
 The standalone ZIP includes the YAML, both menu descriptions, and the license under `TEMPLATES/EdgeTX Games/`, the model picture at `IMAGES/GamePad.png`, and installation instructions. Game ZIPs that include an offline copy should ship the same YAML, license, and model picture at those paths. Use the SHA-256 values below to verify the copies.
 
@@ -23,7 +23,7 @@ The single main view uses a full-width **Model** widget with a 192 × 114 transp
 
 ## Descriptions on the radio
 
-Keep [about.txt](TEMPLATES/EdgeTX%20Games/about.txt) and [EdgeTX Games.txt](TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.txt) in the same folder as the YAML to show descriptions in **New Model**. EdgeTX reads `about.txt` when the folder is highlighted and `EdgeTX Games.txt` when the template is highlighted. [EdgeTX stock templates](https://github.com/EdgeTX/edgetx-sdcard/tree/master/sdcard/color/TEMPLATES/1.Wizard)
+Keep [about.txt](../TEMPLATES/EdgeTX%20Games/about.txt) and [EdgeTX Games.txt](../TEMPLATES/EdgeTX%20Games/EdgeTX%20Games.txt) in the same folder as the YAML to show descriptions in **New Model**. EdgeTX reads `about.txt` when the folder is highlighted and `EdgeTX Games.txt` when the template is highlighted. [EdgeTX stock templates](https://github.com/EdgeTX/edgetx-sdcard/tree/master/sdcard/color/TEMPLATES/1.Wizard)
 
 ## Channel layout
 
