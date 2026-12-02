@@ -1,3 +1,8 @@
+<p align="center">
+  <strong>English</strong> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a><br>
+  <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
+</p>
+
 # DefyGravityFPV Games
 
 A home for the games I make. The first collection is for EdgeTX, where your RC transmitter doubles as a handheld arcade.
@@ -7,6 +12,8 @@ A home for the games I make. The first collection is for EdgeTX, where your RC t
 [Grand Theft Drone](https://github.com/DefyGravityFPV/grand-theft-drone) · [Ultra Dot](https://github.com/DefyGravityFPV/ultra-dot) · [Bad Reflex](https://github.com/DefyGravityFPV/bad-reflex) · [Flappy Drone](https://github.com/DefyGravityFPV/flappy-drone)
 
 Each game's homepage has its own radio compatibility list and installation guide. Links go live as the game repositories are published.
+
+[Set up one EdgeTX model for the games](edgetx/README.md)
 
 ### [Grand Theft Drone](https://github.com/DefyGravityFPV/grand-theft-drone)
 
@@ -38,4 +45,5 @@ with alt text, and a link to its homepage. For a GitHub project, link to
 the repository root. Add a link back to this portfolio from the game's README.
 For a new platform, add a level-two heading and keep each game at level three.
 Keep compatibility details, binaries, and support in the game's own project.
+Review the corresponding translations whenever the English copy changes.
 -->

@@ -1,0 +1,39 @@
+EdgeTX Games for RadioMaster TX15
+
+Use EdgeTX 2.12 and Mode 2 (throttle on the left stick).
+
+1. Unzip this archive. Copy the TEMPLATES and IMAGES folders to the root
+   of the radio's SD card, merging them with the existing folders.
+2. On the radio, open Manage Models > New > New Model > EdgeTX Games,
+   then select EdgeTX Games. Create a fresh model to get this revision.
+3. In Model Setup, check that Internal RF and External RF are Off.
+4. To play on the radio, open a game from Tools or Apps. To play on
+   Windows, check that Model Setup > USB Joystick is Classic, plug a
+   data cable into the radio's data port, and select USB Joystick.
+   In joy.cpl, press and release SW1-SW6 to test Windows buttons 13-18.
+
+The home screen shows the TX15 console logo, radio battery, and clock.
+If the picture is missing, check for IMAGES/GamePad.png on the SD card.
+
+Player guide
+https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md
+
+EdgeTX Games для RadioMaster TX15
+
+Використовуйте EdgeTX 2.12 і режим Mode 2 (ручка газу ліворуч).
+
+1. Розпакуйте архів. Скопіюйте папки TEMPLATES та IMAGES до кореня
+   SD-карти пульта, об’єднавши їх з наявними папками.
+2. На пульті відкрийте Manage Models > New > New Model > EdgeTX Games
+   і виберіть EdgeTX Games. Створіть нову модель із цього шаблону.
+3. У Model Setup перевірте, що Internal RF і External RF вимкнено (Off).
+4. На пульті запускайте ігри з меню Tools або Apps. Для гри у Windows
+   перевірте режим Classic у Model Setup > USB Joystick, під’єднайте
+   кабель до порту даних пульта й виберіть USB Joystick.
+   У joy.cpl натисніть і відпустіть SW1–SW6, щоб перевірити кнопки 13–18.
+
+Головний екран показує емблему TX15, заряд пульта й годинник. Якщо
+зображення відсутнє, перевірте, чи є на SD-карті файл IMAGES/GamePad.png.
+
+Посібник для гравців
+https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.uk.md

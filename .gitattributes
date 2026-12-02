@@ -1,0 +1,6 @@
+# Keep the template ZIP contents byte-identical across Git checkouts.
+"edgetx/TEMPLATES/EdgeTX Games/EdgeTX Games.yml" text eol=lf
+"edgetx/TEMPLATES/EdgeTX Games/LICENSE.txt" text eol=lf
+"edgetx/TEMPLATES/EdgeTX Games/about.txt" text eol=lf
+"edgetx/TEMPLATES/EdgeTX Games/EdgeTX Games.txt" text eol=lf
+edgetx/INSTALL.txt text eol=lf
